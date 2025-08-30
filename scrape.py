@@ -5,9 +5,9 @@ from selenium.webdriver.chrome.service import Service
 def scrape_website(website):
     print("Launching your browser")
 
-    chrome_driver_path = "./chromedriver"
+    # chrome_driver_path = "./chromedriver"
     options = webdriver.ChromeOptions()
-    driver = webdriver.Chrome(service=Service(chrome_driver_path), options=options)
+    driver = webdriver.Chrome(service=Service(), options=options)
 
     try:
         driver.get(website)
